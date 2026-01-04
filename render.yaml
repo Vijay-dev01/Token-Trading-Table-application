@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: token-trading-ws
+    env: node
+    buildCommand: npm install
+    startCommand: node server-standalone.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: ALLOWED_ORIGIN
+        sync: false
+
